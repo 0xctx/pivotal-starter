@@ -1,0 +1,88 @@
+{
+ "automate": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "claude-hello": {
+  "missing": [
+   "CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY"
+  ]
+ },
+ "daily-idea": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T22:08:32Z",
+  "last_status": "ok"
+ },
+ "factory": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "hello": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-18T22:08:32Z",
+  "last_start": "2026-12-18T22:03:05Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50397684042",
+  "waiting": {}
+ },
+ "hello-agent": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "readme-cloudflare": {
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-18T22:08:32Z",
+  "last_start": "2026-12-18T22:03:05Z",
+  "last_status": "needs-setup",
+  "missing": [
+   "CLOUDFLARE_API_TOKEN",
+   "CLOUDFLARE_ACCOUNT_ID"
+  ],
+  "reason": "add the secret CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID",
+  "run": "50397684042",
+  "waiting": {}
+ },
+ "readme-site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-18T22:08:32Z",
+  "last_start": "2026-12-18T22:03:06Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50397684042",
+  "waiting": {}
+ },
+ "stats": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-18T22:08:32Z",
+  "last_start": "2026-12-18T22:08:17Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50397684042",
+  "waiting": {}
+ }
+}
