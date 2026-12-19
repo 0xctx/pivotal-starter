@@ -21,14 +21,14 @@
    "waiting": null
   },
   "daily-idea": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "1d",
+   "kind": "script",
+   "last_end": "2026-12-19T01:21:16Z",
+   "last_start": "2026-12-19T01:21:03Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "waiting": {}
   },
   "factory": {
    "every": null,
@@ -175,8 +175,29 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-19T01:21:03Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "daily-idea",
+   "leg": "daily-idea-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "review": null,
+   "rounds": null,
+   "run": "50424581450",
+   "start": "2026-12-19T01:21:03Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-18T22:08:32Z"
+ "updated": "2026-12-19T01:21:16Z"
 }

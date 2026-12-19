@@ -10,9 +10,17 @@
   ]
  },
  "daily-idea": {
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-19T01:21:16Z",
+  "last_start": "2026-12-19T01:21:03Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
-  ]
+  ],
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+  "run": "50424581450",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
