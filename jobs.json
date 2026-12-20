@@ -84,13 +84,13 @@
   "defers": 0,
   "every": "1d",
   "kind": "script",
-  "last_end": "2026-12-19T22:13:02Z",
-  "last_start": "2026-12-19T22:12:43Z",
+  "last_end": "2026-12-20T22:27:11Z",
+  "last_start": "2026-12-20T22:26:55Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "50546336428",
+  "run": "50688455168",
   "waiting": {}
  }
 }
