@@ -208,5 +208,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "daily-idea-1",
+"job": "daily-idea",
+"status": "needs-setup",
+"start": "2026-12-22T08:58:20Z",
+"end": "2026-12-22T08:58:20Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "51016425325",
+"reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
