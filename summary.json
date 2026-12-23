@@ -83,8 +83,8 @@
   "stats": {
    "every": "1d",
    "kind": "script",
-   "last_end": "2026-12-22T01:29:16Z",
-   "last_start": "2026-12-22T01:28:51Z",
+   "last_end": "2026-12-23T02:25:41Z",
+   "last_start": "2026-12-23T02:25:18Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
@@ -322,8 +322,29 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-23T02:25:23Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "stats",
+   "leg": "stats-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51227810836",
+   "start": "2026-12-23T02:25:18Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-22T08:58:33Z"
+ "updated": "2026-12-23T02:25:41Z"
 }
