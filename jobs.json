@@ -12,14 +12,14 @@
  "daily-idea": {
   "every": "1d",
   "kind": "script",
-  "last_end": "2026-12-24T11:31:44Z",
-  "last_start": "2026-12-24T11:31:32Z",
+  "last_end": "2026-12-25T13:53:38Z",
+  "last_start": "2026-12-25T13:53:26Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
   ],
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
-  "run": "51575909881",
+  "run": "51795405400",
   "waiting": {}
  },
  "doctor": {
