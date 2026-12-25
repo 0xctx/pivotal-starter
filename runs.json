@@ -313,5 +313,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "stats-1",
+"job": "stats",
+"status": "ok",
+"start": "2026-12-25T06:07:02Z",
+"end": "2026-12-25T06:07:06Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "51736861824",
+"reason": "",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
