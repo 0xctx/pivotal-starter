@@ -5,9 +5,20 @@
   ]
  },
  "daily-idea": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-30T07:57:08Z",
+  "last_start": "2026-12-30T07:56:56Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+  "run": "52707206278",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
