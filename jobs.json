@@ -1,0 +1,69 @@
+{
+ "automate": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
+  ]
+ },
+ "daily-idea": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
+  ]
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-30T04:28:21Z",
+  "last_status": "ok"
+ },
+ "factory": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
+  ]
+ },
+ "hello": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-30T04:28:21Z",
+  "last_start": "2026-12-30T04:27:59Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "52679065271",
+  "waiting": {}
+ },
+ "hello-agent": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
+  ]
+ },
+ "readme-site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-30T04:28:21Z",
+  "last_start": "2026-12-30T04:27:59Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "52679065271",
+  "waiting": {}
+ },
+ "stats": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-30T04:28:21Z",
+  "last_start": "2026-12-30T04:27:59Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "52679065271",
+  "waiting": {}
+ }
+}

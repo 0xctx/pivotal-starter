@@ -1,0 +1,141 @@
+{
+ "jobs": {
+  "automate": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "daily-idea": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "factory": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "hello": {
+   "every": null,
+   "kind": "script",
+   "last_end": "2026-12-30T04:28:21Z",
+   "last_start": "2026-12-30T04:27:59Z",
+   "last_status": "ok",
+   "next_try": null,
+   "reason": "",
+   "waiting": {}
+  },
+  "hello-agent": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "readme-site": {
+   "every": null,
+   "kind": "script",
+   "last_end": "2026-12-30T04:28:21Z",
+   "last_start": "2026-12-30T04:27:59Z",
+   "last_status": "ok",
+   "next_try": null,
+   "reason": "",
+   "waiting": {}
+  },
+  "stats": {
+   "every": "1d",
+   "kind": "script",
+   "last_end": "2026-12-30T04:28:21Z",
+   "last_start": "2026-12-30T04:27:59Z",
+   "last_status": "ok",
+   "next_try": null,
+   "reason": "",
+   "waiting": {}
+  }
+ },
+ "runs": [
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:28:03Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "hello",
+   "leg": "hello-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "52679065271",
+   "start": "2026-12-30T04:27:59Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:28:03Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "stats",
+   "leg": "stats-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "52679065271",
+   "start": "2026-12-30T04:27:59Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:28:01Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "readme-site",
+   "leg": "readme-site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "52679065271",
+   "start": "2026-12-30T04:27:59Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  }
+ ],
+ "schema": 1,
+ "updated": "2026-12-30T04:28:21Z"
+}
