@@ -13,8 +13,8 @@
   "daily-idea": {
    "every": "1d",
    "kind": "script",
-   "last_end": "2026-12-30T07:57:08Z",
-   "last_start": "2026-12-30T07:56:56Z",
+   "last_end": "2026-12-31T11:02:00Z",
+   "last_start": "2026-12-31T11:01:44Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
@@ -63,8 +63,8 @@
   "stats": {
    "every": "1d",
    "kind": "script",
-   "last_end": "2026-12-30T04:28:21Z",
-   "last_start": "2026-12-30T04:27:59Z",
+   "last_end": "2026-12-31T11:02:00Z",
+   "last_start": "2026-12-31T11:01:42Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
@@ -155,8 +155,50 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-31T11:01:46Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "stats",
+   "leg": "stats-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "52952668005",
+   "start": "2026-12-31T11:01:42Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-31T11:01:44Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "daily-idea",
+   "leg": "daily-idea-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "review": null,
+   "rounds": null,
+   "run": "52952668005",
+   "start": "2026-12-31T11:01:44Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-30T07:57:08Z"
+ "updated": "2026-12-31T11:02:00Z"
 }
